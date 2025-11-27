@@ -1,0 +1,26 @@
+{
+    "transcript": "[SPEAKER_00]: Halo Jack, gimana kabar lo? [SPEAKER_01]:Aman sih sebenarnya kabar gue hari ini, tapi ya emang karena cuacanya lagi gak tentu, jadi mungkin sedikit kurang fit ya sebenarnya. [SPEAKER_00]: Oke, makasih Jack.",
+    "segments": [
+        {
+            "speaker": "SPEAKER_00",
+            "start": 0.0,
+            "end": 2.34,
+            "text": "Halo Jack, gimana kabra lo?"
+        },
+        {
+            "speaker": "SPEAKER_01",
+            "start": 2.35,
+            "end": 11.34,
+            "text": " Aman sih sebenarnya kabar gue hri ini, tapi ya emag karena cuacanya lagi gak tentu, jadi mungkin sedikit kurang fit ya sebenarnya."
+        },
+        {
+            "speaker": "SPEAKER_00",
+            "start": 11.35,
+            "end": 12.36,
+            "text": " Oke, makasih Jack."
+        }
+    ],
+    "num_speakers": 2,
+    "language": "id",
+    "diarization_enabled": true
+}
